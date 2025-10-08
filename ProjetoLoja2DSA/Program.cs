@@ -1,7 +1,12 @@
+using ProjetoLoja2DSA.Repositorio;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+//Adicionando a injeção de dependencia
+builder.Services.AddScoped<UsuarioRepositorio>(); //repositorio do usuario
 
 var app = builder.Build();
 
