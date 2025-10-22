@@ -1,6 +1,10 @@
-﻿<h1>Login</h1>
+﻿
+<link href="~/css/estilo.css" rel="stylesheet" />
 
-<form asp-action="Login" method="post">
+<form asp-action="Login" method="post" class="login-form">
+
+    <h1>class="Login-title"Login</h1>
+
     <div>
         <label>Email:</label>
         <input type="email" name="email" required />
@@ -9,5 +13,28 @@
         <label>Senha:</label>
         <input type="password" name="senha" required />
     </div>
-    <button type="submit">Login</button>
+    <button type="submit" class="btn btn-outline-dark">Login</button>
+    <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown button
+        </button>
+        <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="#">HTML</a></li>
+            <li><a class="dropdown-item" href="#">CSS</a></li>
+            <li><a class="dropdown-item" href="#">JS</a></li>
+        </ul>
+    </div>
+    <div class="container p-4 bg-black">
+        <div class="row">
+            <div class="col btn btn-outline-primary">
+                Opção 1
+            </div>
+            <div class="col btn btn-outline-danger">
+                Opção 2
+            </div>
+            <div class="col btn btn-outline-success">
+                Opção 3
+            </div>
+        </div>
+    </div>
 </form>
